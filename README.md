@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ShivamGoyal089/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/ShivamGoyal089/DSA/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/ShivamGoyal089/DSA/tree/master/0739-daily-temperatures) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/ShivamGoyal089/DSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Trie
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/ShivamGoyal089/DSA/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/ShivamGoyal089/DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/ShivamGoyal089/DSA/tree/master/0844-backspace-string-compare) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/ShivamGoyal089/DSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2390-removing-stars-from-a-string](https://github.com/ShivamGoyal089/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -91,10 +93,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ShivamGoyal089/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ShivamGoyal089/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ShivamGoyal089/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/ShivamGoyal089/DSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/ShivamGoyal089/DSA/tree/master/0739-daily-temperatures) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/ShivamGoyal089/DSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Linked List
 |  |
 | ------- |
@@ -120,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/ShivamGoyal089/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Greedy
+|  |
+| ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/ShivamGoyal089/DSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 <!---LeetCode Topics End-->
